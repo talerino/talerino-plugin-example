@@ -1,0 +1,4 @@
+<Project>
+  <!-- The same versions as Talerino itself. Only the tests use packages. -->
+  <Import Project="core/Directory.Packages.props" />
+</Project>

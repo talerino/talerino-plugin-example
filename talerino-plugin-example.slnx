@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Talerino.Example/Talerino.Example.csproj" />
+  <Project Path="tests/Talerino.Example.Tests/Talerino.Example.Tests.csproj" />
+</Solution>

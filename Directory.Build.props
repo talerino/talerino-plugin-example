@@ -1,0 +1,4 @@
+<Project>
+  <!-- The same settings as Talerino itself. -->
+  <Import Project="core/Directory.Build.props" />
+</Project>
