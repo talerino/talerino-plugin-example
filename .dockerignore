@@ -1,0 +1,13 @@
+**/bin
+**/obj
+.git
+.github
+docs
+deploy
+tests
+core/.github
+core/web
+core/docs
+core/tests
+core/db
+core/deploy
